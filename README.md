@@ -92,13 +92,3 @@ through a competitor's infra. Concretely, if you adapt these templates:
   swap to double quotes for a string containing an apostrophe rather than
   trying to escape it. Both bugs happened while building these templates
   and are worth watching for when you edit them.
-
-## Where this came from
-
-Extracted from a test suite built against
-[BabyAGI](https://github.com/ladymogwli-wa/Baby-agi) (`qa/` on the
-`claude/babyagi-repo-content-y64ntf` branch) — a concrete, filled-in,
-verified example of both templates in use, including two real findings
-(unauthenticated plaintext-secret exposure, and a confirmed RCE chain) that
-the capability-invocation pattern caught. Worth reading alongside these
-templates to see what "filled in" actually looks like.
