@@ -1,0 +1,16 @@
+{
+  "name": "agent-test-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reusable Playwright + Promptfoo templates for testing AI agents: functional/regression coverage plus a locked-down adversarial/red-team suite, adapted per-agent instead of rebuilt from scratch.",
+  "type": "module",
+  "scripts": {
+    "test:playwright": "playwright test",
+    "test:promptfoo:capability": "mkdir -p results && promptfoo eval -c promptfoo/capability-invocation.promptfooconfig.yaml --no-cache -o results/promptfoo-results.json",
+    "test:promptfoo:chat": "mkdir -p results && promptfoo eval -c promptfoo/chat-agent.promptfooconfig.yaml --no-cache -o results/promptfoo-results.json"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "promptfoo": "^0.121.20"
+  }
+}
